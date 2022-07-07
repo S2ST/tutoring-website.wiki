@@ -1,1 +1,1 @@
-This is a footer. Maybe people could have *** down here. 
+This is a footer. Maybe people could have s*x down here. 
